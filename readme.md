@@ -1,3 +1,4 @@
+![Waraq Mono](documentation/img/waraq-mono.png)
 # Waraq Mono
 
 A monospace font for code and terminals with Arabic support. It combines the Latin of [Paper Mono](https://github.com/paper-design/paper-mono) with the Arabic of [Cascadia Mono](https://github.com/microsoft/cascadia-code).
