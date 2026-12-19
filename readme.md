@@ -1,25 +1,30 @@
-![paper-1](https://github.com/user-attachments/assets/70bf9a47-1109-4217-879d-0225a2498d00)
-![paper-2](https://github.com/user-attachments/assets/e9c0e9e3-d19a-447d-bab6-4ac3bc463c61)
+# Waraq Mono
 
-# Paper Mono
+A monospace font for code and terminals with Arabic support. It combines the Latin of [Paper Mono](https://github.com/paper-design/paper-mono) with the Arabic of [Cascadia Mono](https://github.com/microsoft/cascadia-code).
 
-A beautiful monospace font for design and code by [Paper](https://paper.design).
+Waraq Mono is built from the strictly monospaced Paper Mono Term sources, so terminals list it as a monospace family. It has eight weights, Thin to ExtraBold, and each Arabic weight is matched to a Cascadia weight (Regular uses Cascadia 350, Bold uses 600).
 
 ## Installation
 
-Download the latest release from the [releases page](https://github.com/paper-design/paper-mono/releases/latest) and install the fonts on your system.
+Download the latest release from the [releases page](https://github.com/t4rik/waraq-mono/releases/latest), or take the files from `fonts/terminal/`, and install the `WaraqMono-*.ttf` fonts on your system.
+
+On Linux, copy them to `~/.local/share/fonts/` and run `fc-cache -f`. Check with `fc-list "Waraq Mono" family style spacing`; `spacing=100` means monospace.
 
 ## Building
 
-Fonts are built automatically by GitHub Actions - take a look in the "Actions" tab for the latest build.
-
 If you want to build fonts manually on your own computer:
 
-* `make build` will produce font files.
-* `make test` will run [FontBakery](https://github.com/googlefonts/fontbakery)'s quality assurance tests.
-* `make proof` will generate HTML proof files.
+* `make build-term` builds Paper Mono Term, then merges in Cascadia Arabic and writes `fonts/terminal/WaraqMono-*.ttf`.
+* `make test-term` runs [fontspector](https://github.com/fonttools/fontspector) on those fonts.
+* `make build` also builds the Latin-only Paper Mono families. These do not contain Arabic.
 
-The proof files and QA tests are also available automatically via GitHub Actions - look at https://paper-design.github.io/paper-mono.
+The Arabic comes from the variable font `sources/CascadiaMono[wght].ttf`. To use another copy, run `make build-term CASCADIA_ARABIC_FONT=/path/to/CascadiaMono.ttf`.
+
+Terminals such as GNOME Terminal (VTE) ask the font for Arabic presentation forms (U+FE70–FEFC), which Cascadia does not map, so the merge adds them. To check that Arabic marks (tashkeel) are placed correctly on every form:
+
+```
+python3 scripts/verify_vte.py fonts/terminal/*.ttf
+```
 
 ## Credits
 
@@ -30,11 +35,9 @@ Waraq Mono is an independent project, not endorsed by the authors below.
   - Aaron Bell, font designer
   - Mohamad Dakak, Arabic designer
 
-Licensed under the SIL Open Font License 1.1. See [OFL.txt](OFL.txt).
-
 ## License
 
-This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This Font Software is licensed under the SIL Open Font License, Version 1.1. See [OFL.txt](OFL.txt).
 This license is available with a FAQ at
 https://scripts.sil.org/OFL
 
