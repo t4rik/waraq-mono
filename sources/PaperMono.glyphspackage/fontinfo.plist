@@ -1883,11 +1883,11 @@ axesValues = (
 customParameters = (
 {
 name = hheaAscender;
-value = 955;
+value = 1020;
 },
 {
 name = hheaDescender;
-value = -245;
+value = -490;
 },
 {
 name = hheaLineGap;
@@ -1895,11 +1895,11 @@ value = 0;
 },
 {
 name = typoAscender;
-value = 955;
+value = 1020;
 },
 {
 name = typoDescender;
-value = -245;
+value = -490;
 },
 {
 name = typoLineGap;
@@ -1911,7 +1911,7 @@ value = 1095;
 },
 {
 name = winDescent;
-value = 265;
+value = 510;
 },
 {
 name = "Axis Location";
@@ -1988,11 +1988,11 @@ axesValues = (
 customParameters = (
 {
 name = hheaAscender;
-value = 955;
+value = 1020;
 },
 {
 name = hheaDescender;
-value = -245;
+value = -490;
 },
 {
 name = hheaLineGap;
@@ -2000,11 +2000,11 @@ value = 0;
 },
 {
 name = typoAscender;
-value = 955;
+value = 1020;
 },
 {
 name = typoDescender;
-value = -245;
+value = -490;
 },
 {
 name = typoLineGap;
@@ -2016,7 +2016,7 @@ value = 1095;
 },
 {
 name = winDescent;
-value = 265;
+value = 510;
 },
 {
 name = "Axis Location";
@@ -2095,11 +2095,11 @@ axesValues = (
 customParameters = (
 {
 name = hheaAscender;
-value = 955;
+value = 1020;
 },
 {
 name = hheaDescender;
-value = -245;
+value = -490;
 },
 {
 name = hheaLineGap;
@@ -2107,11 +2107,11 @@ value = 0;
 },
 {
 name = typoAscender;
-value = 955;
+value = 1020;
 },
 {
 name = typoDescender;
-value = -245;
+value = -490;
 },
 {
 name = typoLineGap;
@@ -2123,7 +2123,7 @@ value = 1095;
 },
 {
 name = winDescent;
-value = 265;
+value = 510;
 },
 {
 name = "Axis Location";

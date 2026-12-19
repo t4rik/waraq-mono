@@ -21,6 +21,17 @@ If you want to build fonts manually on your own computer:
 
 The proof files and QA tests are also available automatically via GitHub Actions - look at https://paper-design.github.io/paper-mono.
 
+## Credits
+
+Waraq Mono is an independent project, not endorsed by the authors below.
+
+- [Paper Mono](https://github.com/paper-design/paper-mono), the Latin base, itself adapted from Geist Mono
+- [Cascadia Code](https://github.com/microsoft/cascadia-code), the Arabic glyphs
+  - Aaron Bell, font designer
+  - Mohamad Dakak, Arabic designer
+
+Licensed under the SIL Open Font License 1.1. See [OFL.txt](OFL.txt).
+
 ## License
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
