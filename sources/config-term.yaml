@@ -3,7 +3,7 @@
 # scripts/make-term-source.py; run `make build` rather than building this directly.
 sources:
   - PaperMonoTerm.glyphs
-familyName: "Paper Mono Term"
+familyName: "Waraq Mono"
 outputDir: "../fonts/"
 ttDir: "../fonts/terminal"
 buildStatic: true
@@ -12,7 +12,7 @@ buildVariable: false
 autohintOTF: true
 buildWebfont: false
 stat:
-  PaperMonoTerm[wght].ttf:
+  WaraqMono[wght].ttf:
   - name: Weight
     tag: wght
     values:

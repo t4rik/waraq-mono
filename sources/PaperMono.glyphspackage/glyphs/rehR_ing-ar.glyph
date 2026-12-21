@@ -1,0 +1,189 @@
+{
+glyphname = "rehRing-ar";
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (251,-326);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "reh-ar";
+},
+{
+pos = (55,-242);
+ref = _ringArabic;
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (251,-326);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "32095768-C471-4B85-8401-C543ACAAE93A";
+shapes = (
+{
+ref = "reh-ar";
+},
+{
+pos = (55,-242);
+ref = _ringArabic;
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (251,-326);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "9419EF5F-2A1C-420E-99B3-DB28EEEF0C5F";
+shapes = (
+{
+ref = "reh-ar";
+},
+{
+pos = (55,-242);
+ref = _ringArabic;
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (251,-326);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "reh-ar";
+},
+{
+pos = (55,-242);
+ref = _ringArabic;
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (251,-326);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "BD51174C-BC95-4332-8506-708F971D5E15";
+shapes = (
+{
+ref = "reh-ar";
+},
+{
+pos = (55,-242);
+ref = _ringArabic;
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (251,-326);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "2B9D93D1-4D72-4381-90C6-E6F06D94C358";
+shapes = (
+{
+ref = "reh-ar";
+},
+{
+pos = (55,-242);
+ref = _ringArabic;
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (251,-326);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "EE6FEAC5-9E5D-4454-96F4-47A7F7D88706";
+shapes = (
+{
+ref = "reh-ar";
+},
+{
+pos = (55,-242);
+ref = _ringArabic;
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (251,-326);
+}
+);
+layerId = m003;
+shapes = (
+{
+ref = "reh-ar";
+},
+{
+pos = (55,-242);
+ref = _ringArabic;
+}
+);
+width = 606;
+}
+);
+script = arabic;
+unicode = 1683;
+}

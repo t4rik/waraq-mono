@@ -1,0 +1,148 @@
+{
+glyphname = "wawDotcenter-ar.fina";
+layers = (
+{
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "waw-ar.fina";
+},
+{
+pos = (-123,-199);
+ref = "dotcenter-ar";
+scale = (0.96,0.96);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "8DBA2085-2BD7-4C19-8957-6E20D7DB58C3";
+shapes = (
+{
+ref = "waw-ar.fina";
+},
+{
+pos = (-123,-199);
+ref = "dotcenter-ar";
+scale = (0.96,0.96);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "652A3902-1C49-4C1B-AFE7-2DE4952954AF";
+shapes = (
+{
+ref = "waw-ar.fina";
+},
+{
+pos = (-123,-199);
+ref = "dotcenter-ar";
+scale = (0.96,0.96);
+}
+);
+width = 606;
+},
+{
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "waw-ar.fina";
+},
+{
+pos = (-123,-199);
+ref = "dotcenter-ar";
+scale = (0.96,0.96);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "5563799A-A06F-4990-8E39-C553DD8DBFDF";
+shapes = (
+{
+ref = "waw-ar.fina";
+},
+{
+pos = (-123,-199);
+ref = "dotcenter-ar";
+scale = (0.96,0.96);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "7E80766A-7F59-4D4C-9B44-06A1A2AA634E";
+shapes = (
+{
+ref = "waw-ar.fina";
+},
+{
+pos = (-118,-186);
+ref = "dotcenter-ar";
+scale = (0.924,0.924);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "6BFC286E-529F-4678-A91E-E02714647D90";
+shapes = (
+{
+ref = "waw-ar.fina";
+},
+{
+pos = (-114,-173);
+ref = "dotcenter-ar";
+scale = (0.888,0.888);
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = "waw-ar.fina";
+},
+{
+pos = (-108,-155);
+ref = "dotcenter-ar";
+scale = (0.84,0.84);
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}

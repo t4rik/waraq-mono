@@ -1,0 +1,149 @@
+{
+glyphname = "tcheh-ar";
+layers = (
+{
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (48,-175);
+ref = "threedotsdowncenter-ar";
+scale = (0.94,0.94);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "6F09BCBC-9862-4227-8B4D-A60341656D8F";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (48,-175);
+ref = "threedotsdowncenter-ar";
+scale = (0.94,0.94);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "5084FD6F-E55C-41A1-98C0-344CEE7007AC";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (48,-175);
+ref = "threedotsdowncenter-ar";
+scale = (0.94,0.94);
+}
+);
+width = 606;
+},
+{
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (55,-175);
+ref = "threedotsdowncenter-ar";
+scale = (0.94,0.94);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "B0B65A4E-F746-41BE-A79B-FD888FABCD26";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (58,-175);
+ref = "threedotsdowncenter-ar";
+scale = (0.94,0.94);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "68135ECC-3B3C-4736-B0FB-1A03E2BB52C5";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (60,-169);
+ref = "threedotsdowncenter-ar";
+scale = (0.94,0.94);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "8E6AE28D-0BD8-466F-899B-6ACF0F0CFF14";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (61,-164);
+ref = "threedotsdowncenter-ar";
+scale = (0.94,0.94);
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (63,-156);
+ref = "threedotsdowncenter-ar";
+scale = (0.94,0.94);
+}
+);
+width = 606;
+}
+);
+script = arabic;
+unicode = 1670;
+}

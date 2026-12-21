@@ -1,0 +1,149 @@
+{
+glyphname = "dyeh-ar";
+layers = (
+{
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (29,-185);
+ref = "twodotsverticalcenter-ar";
+scale = (1.001,1);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "B969FE15-D671-476E-84F9-1487832157FD";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (29,-185);
+ref = "twodotsverticalcenter-ar";
+scale = (1.001,1);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "E02AC334-1853-48A4-AC95-E5FE417BB031";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (29,-185);
+ref = "twodotsverticalcenter-ar";
+scale = (1.001,1);
+}
+);
+width = 606;
+},
+{
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (36,-185);
+ref = "twodotsverticalcenter-ar";
+scale = (1.001,1);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "ACADBFD3-B92A-41A0-B997-11DF86EC3592";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (39,-185);
+ref = "twodotsverticalcenter-ar";
+scale = (1.001,1);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "7334412C-0E30-49B9-9429-99CA1A664527";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (45,-181);
+ref = "twodotsverticalcenter-ar";
+scale = (0.989,0.988);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "38B96308-009A-4331-8749-D70445A8F52D";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (50,-178);
+ref = "twodotsverticalcenter-ar";
+scale = (0.976,0.976);
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (57,-173);
+ref = "twodotsverticalcenter-ar";
+scale = (0.96,0.96);
+}
+);
+width = 606;
+}
+);
+script = arabic;
+unicode = 1668;
+}

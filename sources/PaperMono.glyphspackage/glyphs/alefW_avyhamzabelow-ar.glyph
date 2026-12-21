@@ -1,0 +1,189 @@
+{
+glyphname = "alefWavyhamzabelow-ar";
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (282,-264);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "alef-ar";
+},
+{
+pos = (4,-13);
+ref = "wavyhamzabelow-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (282,-264);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "312366F3-7E87-4A15-BA11-79C7F53B092B";
+shapes = (
+{
+ref = "alef-ar";
+},
+{
+pos = (4,-13);
+ref = "wavyhamzabelow-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (282,-264);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "69121F13-84BE-43A5-9A2C-37A2121775FE";
+shapes = (
+{
+ref = "alef-ar";
+},
+{
+pos = (4,-13);
+ref = "wavyhamzabelow-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (282,-264);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "alef-ar";
+},
+{
+pos = (4,-13);
+ref = "wavyhamzabelow-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (282,-264);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "1EDEB9D1-ED6C-48CE-ACEF-69D90D254E92";
+shapes = (
+{
+ref = "alef-ar";
+},
+{
+pos = (4,-13);
+ref = "wavyhamzabelow-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (282,-264);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "F64B14BA-7CF4-4600-8634-95D036EDBC8E";
+shapes = (
+{
+ref = "alef-ar";
+},
+{
+pos = (4,-13);
+ref = "wavyhamzabelow-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (282,-264);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "E8C97250-9D25-4053-BC9E-DCDCD4524636";
+shapes = (
+{
+ref = "alef-ar";
+},
+{
+pos = (4,-13);
+ref = "wavyhamzabelow-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (282,-264);
+}
+);
+layerId = m003;
+shapes = (
+{
+ref = "alef-ar";
+},
+{
+pos = (4,-13);
+ref = "wavyhamzabelow-ar";
+}
+);
+width = 606;
+}
+);
+script = arabic;
+unicode = 1651;
+}

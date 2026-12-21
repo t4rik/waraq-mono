@@ -1,0 +1,141 @@
+{
+glyphname = "yehVinverted-farsi";
+layers = (
+{
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "alefMaksura-ar";
+},
+{
+pos = (-149,-9);
+ref = "vinvertedabove-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "4C6CF6E0-0B36-4E6E-B4CC-9D21A526059D";
+shapes = (
+{
+ref = "alefMaksura-ar";
+},
+{
+pos = (-149,-9);
+ref = "vinvertedabove-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "55686A3E-EEF3-41F4-B79B-39A870DA48E6";
+shapes = (
+{
+ref = "alefMaksura-ar";
+},
+{
+pos = (-149,-9);
+ref = "vinvertedabove-ar";
+}
+);
+width = 606;
+},
+{
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "alefMaksura-ar";
+},
+{
+pos = (-149,-9);
+ref = "vinvertedabove-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "A9ADF29E-780B-4A40-A830-381C3D1035F8";
+shapes = (
+{
+ref = "alefMaksura-ar";
+},
+{
+pos = (-149,-9);
+ref = "vinvertedabove-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "3D70BFBA-DB33-418B-A430-D8A055F89FD3";
+shapes = (
+{
+ref = "alefMaksura-ar";
+},
+{
+pos = (-153,-9);
+ref = "vinvertedabove-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "D4CEE0AD-E3D9-40E4-B16B-AD2942D68FF6";
+shapes = (
+{
+ref = "alefMaksura-ar";
+},
+{
+pos = (-156,-9);
+ref = "vinvertedabove-ar";
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = "alefMaksura-ar";
+},
+{
+pos = (-160,-9);
+ref = "vinvertedabove-ar";
+}
+);
+width = 606;
+}
+);
+script = arabic;
+unicode = 1597;
+}

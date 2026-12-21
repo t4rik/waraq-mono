@@ -1,0 +1,188 @@
+{
+glyphname = _alefabove;
+layers = (
+{
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(335,292,l),
+(340,352,o),
+(334,438,o),
+(317,504,c),
+(270,504,l),
+(286,436,o),
+(291,364,o),
+(291,292,c)
+);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "45595EDA-E46B-490E-9673-F9604B60BFDA";
+shapes = (
+{
+closed = 1;
+nodes = (
+(335,292,l),
+(340,352,o),
+(334,438,o),
+(317,504,c),
+(270,504,l),
+(286,436,o),
+(291,364,o),
+(291,292,c)
+);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "65788637-18F8-4250-BB09-EFBD98A36B48";
+shapes = (
+{
+closed = 1;
+nodes = (
+(335,292,l),
+(340,352,o),
+(334,438,o),
+(317,504,c),
+(270,504,l),
+(286,436,o),
+(291,364,o),
+(291,292,c)
+);
+}
+);
+width = 606;
+},
+{
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+closed = 1;
+nodes = (
+(346,292,l),
+(351,346,o),
+(346,438,o),
+(329,504,c),
+(258,504,l),
+(274,436,o),
+(280,364,o),
+(280,292,c)
+);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "4CA9F8A8-4111-4BF6-A59A-654D118EEA78";
+shapes = (
+{
+closed = 1;
+nodes = (
+(351,292,l),
+(357,342,o),
+(352,438,o),
+(335,504,c),
+(252,504,l),
+(268,436,o),
+(275,364,o),
+(275,292,c)
+);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "84767B1E-5721-45D7-93A5-FEFC22898DF2";
+shapes = (
+{
+closed = 1;
+nodes = (
+(355,290,l),
+(360,341,o),
+(355,440,o),
+(338,506,c),
+(249,506,l),
+(265,438,o),
+(272,363,o),
+(272,290,c)
+);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "54C5B2D6-EFA4-4A8F-8E3B-294E1C8A580A";
+shapes = (
+{
+closed = 1;
+nodes = (
+(358,289,l),
+(363,339,o),
+(358,441,o),
+(341,508,c),
+(246,508,l),
+(262,439,o),
+(269,361,o),
+(269,289,c)
+);
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(362,287,l),
+(367,337,o),
+(362,443,o),
+(345,510,c),
+(242,510,l),
+(258,441,o),
+(265,359,o),
+(265,287,c)
+);
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}

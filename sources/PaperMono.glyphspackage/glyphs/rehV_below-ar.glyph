@@ -1,0 +1,197 @@
+{
+glyphname = "rehVbelow-ar";
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (264,-394);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "reh-ar";
+},
+{
+pos = (-38,-211);
+ref = "_vbelow-ar";
+scale = (1,1);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (264,-394);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "17935010-3E40-48C0-8D87-C8AEF46A8445";
+shapes = (
+{
+ref = "reh-ar";
+},
+{
+pos = (-38,-211);
+ref = "_vbelow-ar";
+scale = (1,1);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (264,-394);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "E4A2947F-EF3C-44EE-88E6-1A7375BBB7F3";
+shapes = (
+{
+ref = "reh-ar";
+},
+{
+pos = (-38,-211);
+ref = "_vbelow-ar";
+scale = (1,1);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (255,-401);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "reh-ar";
+},
+{
+pos = (-39,-214);
+ref = "_vbelow-ar";
+scale = (0.96,0.96);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (250,-404);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "5063379A-28BC-460A-9261-4CBB3E6CFFE8";
+shapes = (
+{
+ref = "reh-ar";
+},
+{
+pos = (-40,-216);
+ref = "_vbelow-ar";
+scale = (0.94,0.94);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (250,-410);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "50BD6F66-1D51-4AF7-ADBA-BB86605AC3E5";
+shapes = (
+{
+ref = "reh-ar";
+},
+{
+pos = (-36,-221);
+ref = "_vbelow-ar";
+scale = (0.928,0.928);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (249,-416);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "524FFEB6-5E89-475F-B042-3A0B1A813558";
+shapes = (
+{
+ref = "reh-ar";
+},
+{
+pos = (-33,-225);
+ref = "_vbelow-ar";
+scale = (0.916,0.916);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (248,-423);
+}
+);
+layerId = m003;
+shapes = (
+{
+ref = "reh-ar";
+},
+{
+pos = (-28,-231);
+ref = "_vbelow-ar";
+scale = (0.9,0.9);
+}
+);
+width = 606;
+}
+);
+script = arabic;
+unicode = 1685;
+}

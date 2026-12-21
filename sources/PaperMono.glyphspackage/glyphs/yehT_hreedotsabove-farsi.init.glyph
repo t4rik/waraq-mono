@@ -1,0 +1,172 @@
+{
+glyphname = "yehThreedotsabove-farsi.init";
+layers = (
+{
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "behDotless-ar.init";
+},
+{
+pos = (139,139);
+ref = "threedotsupabove-ar";
+},
+{
+pos = (106,-12);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "FB7D339D-0333-4826-BFF9-8F74A19F0B3A";
+shapes = (
+{
+ref = "behDotless-ar.init";
+},
+{
+pos = (139,139);
+ref = "threedotsupabove-ar";
+},
+{
+pos = (106,-12);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "ED788332-2E2B-483D-90CE-3B462F7F50AF";
+shapes = (
+{
+ref = "behDotless-ar.init";
+},
+{
+pos = (139,139);
+ref = "threedotsupabove-ar";
+},
+{
+pos = (106,-12);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "behDotless-ar.init";
+},
+{
+pos = (125,159);
+ref = "threedotsupabove-ar";
+},
+{
+pos = (93,-12);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "4C9380B2-EE91-4241-8C93-3233BD049E2B";
+shapes = (
+{
+ref = "behDotless-ar.init";
+},
+{
+pos = (119,169);
+ref = "threedotsupabove-ar";
+},
+{
+pos = (86,-12);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "31EBFD0A-A8C7-4D2A-B000-1998E41DC281";
+shapes = (
+{
+ref = "behDotless-ar.init";
+},
+{
+pos = (119,168);
+ref = "threedotsupabove-ar";
+},
+{
+pos = (86,-12);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "6E87F5E7-7298-44FF-88D5-15DFF6398F63";
+shapes = (
+{
+ref = "behDotless-ar.init";
+},
+{
+pos = (119,166);
+ref = "threedotsupabove-ar";
+},
+{
+pos = (86,-12);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = "behDotless-ar.init";
+},
+{
+pos = (119,164);
+ref = "threedotsupabove-ar";
+},
+{
+pos = (86,-12);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}

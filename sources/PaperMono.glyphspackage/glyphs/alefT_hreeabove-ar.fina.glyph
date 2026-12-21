@@ -1,0 +1,188 @@
+{
+glyphname = "alefThreeabove-ar.fina";
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (137,793);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "alef-ar.fina.short";
+},
+{
+pos = (-180,-42);
+ref = "three-persian.small01";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (137,793);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "B4DB55DE-7132-462B-BEC8-AFCB339994DF";
+shapes = (
+{
+ref = "alef-ar.fina.short";
+},
+{
+pos = (-180,-42);
+ref = "three-persian.small01";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (137,793);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "BE010E47-71C1-40AE-B0A0-2B7DF5AF04C5";
+shapes = (
+{
+ref = "alef-ar.fina.short";
+},
+{
+pos = (-180,-42);
+ref = "three-persian.small01";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (137,793);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "alef-ar.fina.short";
+},
+{
+pos = (-180,-42);
+ref = "three-persian.small01";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (137,793);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "6D2BC93F-DEE0-44C7-8AED-86122FA806B7";
+shapes = (
+{
+ref = "alef-ar.fina.short";
+},
+{
+pos = (-180,-42);
+ref = "three-persian.small01";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (132,793);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "121DF2D8-23A3-4217-BAAE-705C3407C812";
+shapes = (
+{
+ref = "alef-ar.fina.short";
+},
+{
+pos = (-184,-42);
+ref = "three-persian.small01";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (128,793);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "0A3CF4CD-3DEA-4781-B276-3096074C34CF";
+shapes = (
+{
+ref = "alef-ar.fina.short";
+},
+{
+pos = (-189,-42);
+ref = "three-persian.small01";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (122,793);
+}
+);
+layerId = m003;
+shapes = (
+{
+ref = "alef-ar.fina.short";
+},
+{
+pos = (-195,-42);
+ref = "three-persian.small01";
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}

@@ -1,0 +1,141 @@
+{
+glyphname = "yeh-ar.fina";
+layers = (
+{
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "alefMaksura-ar.fina";
+},
+{
+pos = (-43,-172);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "3BC87076-91FB-4C64-AB4D-BB93B1ADBA82";
+shapes = (
+{
+ref = "alefMaksura-ar.fina";
+},
+{
+pos = (-43,-172);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "D4662662-BDCF-4DA4-B652-14427F465941";
+shapes = (
+{
+ref = "alefMaksura-ar.fina";
+},
+{
+pos = (-43,-172);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "alefMaksura-ar.fina";
+},
+{
+pos = (-43,-185);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "08258EF6-01DA-4F70-9685-5113570108A3";
+shapes = (
+{
+ref = "alefMaksura-ar.fina";
+},
+{
+pos = (-43,-191);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "768A7587-0684-4E8D-8999-54A613F9F47E";
+shapes = (
+{
+ref = "alefMaksura-ar.fina";
+},
+{
+pos = (-43,-194);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "B956C088-5052-47F7-A58A-58A2801080C8";
+shapes = (
+{
+ref = "alefMaksura-ar.fina";
+},
+{
+pos = (-43,-197);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = "alefMaksura-ar.fina";
+},
+{
+pos = (-43,-201);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+}
+);
+script = arabic;
+unicode = 65266;
+}

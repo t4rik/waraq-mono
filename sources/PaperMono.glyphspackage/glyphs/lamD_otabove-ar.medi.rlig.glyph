@@ -1,0 +1,188 @@
+{
+glyphname = "lamDotabove-ar.medi.rlig";
+layers = (
+{
+anchors = (
+{
+name = overlap;
+pos = (0,0);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "lam-ar.medi.rlig";
+},
+{
+pos = (179,467);
+ref = "dotabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = overlap;
+pos = (0,0);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "71DD1C6E-80AC-4024-B681-92801BB1FD91";
+shapes = (
+{
+ref = "lam-ar.medi.rlig";
+},
+{
+pos = (179,467);
+ref = "dotabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = overlap;
+pos = (0,0);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "9A734E2D-2230-4237-84B6-870DFA183A3B";
+shapes = (
+{
+ref = "lam-ar.medi.rlig";
+},
+{
+pos = (179,467);
+ref = "dotabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = overlap;
+pos = (0,0);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "lam-ar.medi.rlig";
+},
+{
+pos = (175,467);
+ref = "dotabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = overlap;
+pos = (0,0);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "5A547950-ACCE-4656-ADEC-B9F5C7064910";
+shapes = (
+{
+ref = "lam-ar.medi.rlig";
+},
+{
+pos = (174,467);
+ref = "dotabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = overlap;
+pos = (0,0);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "461CD4CF-4B15-4458-871F-C29DB924DBFA";
+shapes = (
+{
+ref = "lam-ar.medi.rlig";
+},
+{
+pos = (174,467);
+ref = "dotabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = overlap;
+pos = (0,0);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "85BEFBD7-4CAF-4DD3-8837-4A8ADB2C8BA0";
+shapes = (
+{
+ref = "lam-ar.medi.rlig";
+},
+{
+pos = (174,467);
+ref = "dotabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = overlap;
+pos = (0,0);
+}
+);
+layerId = m003;
+shapes = (
+{
+ref = "lam-ar.medi.rlig";
+},
+{
+pos = (174,467);
+ref = "dotabove-ar";
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}

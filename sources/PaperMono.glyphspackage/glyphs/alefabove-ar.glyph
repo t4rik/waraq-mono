@@ -1,0 +1,199 @@
+{
+category = Mark;
+glyphname = "alefabove-ar";
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (314,266);
+},
+{
+name = top;
+pos = (289,518);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+pos = (-1,2);
+ref = _alefabove;
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (314,266);
+},
+{
+name = top;
+pos = (289,518);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "4C03CC14-C000-47FA-9F47-4288F91AEC02";
+shapes = (
+{
+pos = (-1,2);
+ref = _alefabove;
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (314,266);
+},
+{
+name = top;
+pos = (289,518);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "F4AB6385-8279-48CB-9DB8-65CD2696B8B0";
+shapes = (
+{
+pos = (-1,2);
+ref = _alefabove;
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (314,266);
+},
+{
+name = top;
+pos = (289,518);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+pos = (-1,2);
+ref = _alefabove;
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (314,266);
+},
+{
+name = top;
+pos = (289,518);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "758A49F0-6E86-4FA2-A344-ABA00288B8E0";
+shapes = (
+{
+pos = (-1,2);
+ref = _alefabove;
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (314,266);
+},
+{
+name = top;
+pos = (289,518);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "7FF8DACA-2061-461B-B8E7-AC433533D250";
+shapes = (
+{
+pos = (-1,2);
+ref = _alefabove;
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (314,266);
+},
+{
+name = top;
+pos = (289,518);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "54A8B7FA-528E-4C3A-865F-72B31006EBDE";
+shapes = (
+{
+pos = (-1,2);
+ref = _alefabove;
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (314,266);
+},
+{
+name = top;
+pos = (289,518);
+}
+);
+layerId = m003;
+shapes = (
+{
+pos = (-1,2);
+ref = _alefabove;
+}
+);
+width = 0;
+}
+);
+script = arabic;
+subCategory = Nonspacing;
+unicode = 1648;
+}

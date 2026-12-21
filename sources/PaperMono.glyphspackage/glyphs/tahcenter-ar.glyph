@@ -1,0 +1,172 @@
+{
+glyphname = "tahcenter-ar";
+layers = (
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+pos = (52,-203);
+ref = _tahabove;
+scale = (0.9,0.9);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "998A3C16-42BA-47CA-95CC-0D533A449901";
+shapes = (
+{
+pos = (52,-203);
+ref = _tahabove;
+scale = (0.9,0.9);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "20EFED79-814F-47D0-9269-9DB0105BCC0B";
+shapes = (
+{
+pos = (52,-203);
+ref = _tahabove;
+scale = (0.9,0.9);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+pos = (52,-203);
+ref = _tahabove;
+scale = (0.9,0.9);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "8C31DC69-9BC7-4F9A-9F44-6F55DA7B2191";
+shapes = (
+{
+pos = (52,-203);
+ref = _tahabove;
+scale = (0.9,0.9);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (301,165);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "D76BC335-BBA9-42CC-AD68-3E769E495675";
+shapes = (
+{
+pos = (52,-203);
+ref = _tahabove;
+scale = (0.9,0.9);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (299,168);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "E7D77EA1-0232-4195-AFC1-692D7EC6B885";
+shapes = (
+{
+pos = (52,-203);
+ref = _tahabove;
+scale = (0.9,0.9);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (297,172);
+}
+);
+layerId = m003;
+shapes = (
+{
+pos = (52,-203);
+ref = _tahabove;
+scale = (0.9,0.9);
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}

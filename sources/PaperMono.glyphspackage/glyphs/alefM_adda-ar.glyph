@@ -1,0 +1,189 @@
+{
+glyphname = "alefMadda-ar";
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (297,781);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "alef-ar.short";
+},
+{
+pos = (-8,41);
+ref = "madda-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (297,781);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "5F863460-B989-4595-8286-0DE5CC465B67";
+shapes = (
+{
+ref = "alef-ar.short";
+},
+{
+pos = (-8,41);
+ref = "madda-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (297,781);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "A555E4EB-DE51-4818-8E99-130D0E036C07";
+shapes = (
+{
+ref = "alef-ar.short";
+},
+{
+pos = (-8,41);
+ref = "madda-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (297,781);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "alef-ar.short";
+},
+{
+pos = (-8,41);
+ref = "madda-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (297,781);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "53E341B7-0E12-4256-A7EC-DEDF42676C03";
+shapes = (
+{
+ref = "alef-ar.short";
+},
+{
+pos = (-8,41);
+ref = "madda-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (297,781);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "0E24A5B0-EE89-42E8-AAAF-9BDCA4B6B910";
+shapes = (
+{
+ref = "alef-ar.short";
+},
+{
+pos = (-8,41);
+ref = "madda-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (297,781);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "72F3B410-D7EF-413E-A7C6-E37E44133F8C";
+shapes = (
+{
+ref = "alef-ar.short";
+},
+{
+pos = (-8,41);
+ref = "madda-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (297,781);
+}
+);
+layerId = m003;
+shapes = (
+{
+ref = "alef-ar.short";
+},
+{
+pos = (-8,41);
+ref = "madda-ar";
+}
+);
+width = 606;
+}
+);
+script = arabic;
+unicode = (1570,65153);
+}

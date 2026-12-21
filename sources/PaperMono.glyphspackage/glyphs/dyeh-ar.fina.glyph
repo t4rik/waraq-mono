@@ -1,0 +1,148 @@
+{
+glyphname = "dyeh-ar.fina";
+layers = (
+{
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "hah-ar.fina";
+},
+{
+pos = (6,-199);
+ref = "twodotsverticalcenter-ar";
+scale = (1.001,1);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "74A9F74F-1337-4487-B0AE-000E08D6F316";
+shapes = (
+{
+ref = "hah-ar.fina";
+},
+{
+pos = (6,-199);
+ref = "twodotsverticalcenter-ar";
+scale = (1.001,1);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "593F1EB4-D478-4145-BD1E-0877224D2B9D";
+shapes = (
+{
+ref = "hah-ar.fina";
+},
+{
+pos = (6,-199);
+ref = "twodotsverticalcenter-ar";
+scale = (1.001,1);
+}
+);
+width = 606;
+},
+{
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "hah-ar.fina";
+},
+{
+pos = (6,-199);
+ref = "twodotsverticalcenter-ar";
+scale = (1.001,1);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "6722A82A-EEE4-4804-AC12-12CF7FD61D5B";
+shapes = (
+{
+ref = "hah-ar.fina";
+},
+{
+pos = (6,-199);
+ref = "twodotsverticalcenter-ar";
+scale = (1.001,1);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "DF8F3F80-4BDF-4D14-A10A-25110DD19CB8";
+shapes = (
+{
+ref = "hah-ar.fina";
+},
+{
+pos = (9,-192);
+ref = "twodotsverticalcenter-ar";
+scale = (0.989,0.988);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "DD979ECA-FFBA-4BAF-B42B-1181FD392689";
+shapes = (
+{
+ref = "hah-ar.fina";
+},
+{
+pos = (13,-185);
+ref = "twodotsverticalcenter-ar";
+scale = (0.976,0.976);
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = "hah-ar.fina";
+},
+{
+pos = (19,-176);
+ref = "twodotsverticalcenter-ar";
+scale = (0.96,0.96);
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}

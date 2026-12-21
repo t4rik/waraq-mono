@@ -1,0 +1,173 @@
+{
+glyphname = "ghainDotbelow-ar";
+layers = (
+{
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "ain-ar";
+},
+{
+pos = (-47,230);
+ref = "dotabove-ar";
+},
+{
+pos = (31,-219);
+ref = "dotcenter-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "0A96E437-EC10-487F-8E28-3E15CF403EB0";
+shapes = (
+{
+ref = "ain-ar";
+},
+{
+pos = (-47,230);
+ref = "dotabove-ar";
+},
+{
+pos = (31,-219);
+ref = "dotcenter-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "8E03C8DE-ADE0-4BD5-9A46-835C6A285E5E";
+shapes = (
+{
+ref = "ain-ar";
+},
+{
+pos = (-47,230);
+ref = "dotabove-ar";
+},
+{
+pos = (31,-219);
+ref = "dotcenter-ar";
+}
+);
+width = 606;
+},
+{
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "ain-ar";
+},
+{
+pos = (-47,230);
+ref = "dotabove-ar";
+},
+{
+pos = (31,-219);
+ref = "dotcenter-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "0D0A4795-9E42-4471-8BB2-EBA4B84CEA8B";
+shapes = (
+{
+ref = "ain-ar";
+},
+{
+pos = (-47,230);
+ref = "dotabove-ar";
+},
+{
+pos = (31,-219);
+ref = "dotcenter-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "911712AD-ABCC-4D5D-9CB7-E1652CC674F4";
+shapes = (
+{
+ref = "ain-ar";
+},
+{
+pos = (-47,230);
+ref = "dotabove-ar";
+},
+{
+pos = (31,-219);
+ref = "dotcenter-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "2D54F5E1-1525-47DE-B874-A6F279C02831";
+shapes = (
+{
+ref = "ain-ar";
+},
+{
+pos = (-47,230);
+ref = "dotabove-ar";
+},
+{
+pos = (31,-219);
+ref = "dotcenter-ar";
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = "ain-ar";
+},
+{
+pos = (-47,230);
+ref = "dotabove-ar";
+},
+{
+pos = (31,-219);
+ref = "dotcenter-ar";
+}
+);
+width = 606;
+}
+);
+script = arabic;
+unicode = 1788;
+}

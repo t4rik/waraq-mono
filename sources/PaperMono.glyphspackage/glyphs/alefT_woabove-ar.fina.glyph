@@ -1,0 +1,188 @@
+{
+glyphname = "alefTwoabove-ar.fina";
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (112,793);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+pos = (-209,-42);
+ref = "two-persian.small01";
+},
+{
+ref = "alef-ar.fina.short";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (112,793);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "137FF386-4DA2-4888-99FE-24B09FC8B8F1";
+shapes = (
+{
+pos = (-209,-42);
+ref = "two-persian.small01";
+},
+{
+ref = "alef-ar.fina.short";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (112,793);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "432670A0-0B70-46F1-9E7E-57A6817EC4AA";
+shapes = (
+{
+pos = (-209,-42);
+ref = "two-persian.small01";
+},
+{
+ref = "alef-ar.fina.short";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (112,793);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+pos = (-209,-42);
+ref = "two-persian.small01";
+},
+{
+ref = "alef-ar.fina.short";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (112,793);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "8FEA9E50-9156-42C2-843C-E0493A53A396";
+shapes = (
+{
+pos = (-209,-42);
+ref = "two-persian.small01";
+},
+{
+ref = "alef-ar.fina.short";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (107,793);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "1F7CD4D0-61F8-46A6-B6FA-775842EBD389";
+shapes = (
+{
+pos = (-214,-42);
+ref = "two-persian.small01";
+},
+{
+ref = "alef-ar.fina.short";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (103,793);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "EE353300-68FC-43F4-A698-005959343CD0";
+shapes = (
+{
+pos = (-218,-42);
+ref = "two-persian.small01";
+},
+{
+ref = "alef-ar.fina.short";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = top;
+pos = (96,793);
+}
+);
+layerId = m003;
+shapes = (
+{
+pos = (-224,-42);
+ref = "two-persian.small01";
+},
+{
+ref = "alef-ar.fina.short";
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}

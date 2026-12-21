@@ -1,0 +1,172 @@
+{
+glyphname = "ghainDotbelow-ar.fina";
+layers = (
+{
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "ain-ar.fina";
+},
+{
+pos = (-5,128);
+ref = "dotabove-ar";
+},
+{
+pos = (19,-269);
+ref = "dotcenter-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "0BAA5D46-474C-4C02-B4FF-54F5890816CA";
+shapes = (
+{
+ref = "ain-ar.fina";
+},
+{
+pos = (-5,128);
+ref = "dotabove-ar";
+},
+{
+pos = (19,-269);
+ref = "dotcenter-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "97092C8C-A2C5-4496-82DF-372A4146A7F2";
+shapes = (
+{
+ref = "ain-ar.fina";
+},
+{
+pos = (-5,128);
+ref = "dotabove-ar";
+},
+{
+pos = (19,-269);
+ref = "dotcenter-ar";
+}
+);
+width = 606;
+},
+{
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "ain-ar.fina";
+},
+{
+pos = (2,134);
+ref = "dotabove-ar";
+},
+{
+pos = (26,-256);
+ref = "dotcenter-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "92495670-2701-480A-9860-17793E908C56";
+shapes = (
+{
+ref = "ain-ar.fina";
+},
+{
+pos = (5,138);
+ref = "dotabove-ar";
+},
+{
+pos = (29,-249);
+ref = "dotcenter-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "DCDB5E33-7BAB-411B-B3AD-71655340E537";
+shapes = (
+{
+ref = "ain-ar.fina";
+},
+{
+pos = (5,138);
+ref = "dotabove-ar";
+},
+{
+pos = (25,-246);
+ref = "dotcenter-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "FA0AD05B-8BE5-4894-8095-99033EC5000F";
+shapes = (
+{
+ref = "ain-ar.fina";
+},
+{
+pos = (5,138);
+ref = "dotabove-ar";
+},
+{
+pos = (21,-242);
+ref = "dotcenter-ar";
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = "ain-ar.fina";
+},
+{
+pos = (5,138);
+ref = "dotabove-ar";
+},
+{
+pos = (16,-237);
+ref = "dotcenter-ar";
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}

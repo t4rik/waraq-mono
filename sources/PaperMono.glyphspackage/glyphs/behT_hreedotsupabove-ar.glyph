@@ -1,0 +1,173 @@
+{
+glyphname = "behThreedotsupabove-ar";
+layers = (
+{
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "behDotless-ar";
+},
+{
+pos = (-5,42);
+ref = "threedotsupabove-ar";
+},
+{
+pos = (-10,-12);
+ref = "dotbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "52A597B3-4130-4617-BBF8-8DC8F6D47B60";
+shapes = (
+{
+ref = "behDotless-ar";
+},
+{
+pos = (-5,42);
+ref = "threedotsupabove-ar";
+},
+{
+pos = (-10,-12);
+ref = "dotbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "92B7A20E-94BF-476A-9E1F-BC2C7C8A74CF";
+shapes = (
+{
+ref = "behDotless-ar";
+},
+{
+pos = (-5,42);
+ref = "threedotsupabove-ar";
+},
+{
+pos = (-10,-12);
+ref = "dotbelow-ar";
+}
+);
+width = 606;
+},
+{
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "behDotless-ar";
+},
+{
+pos = (-5,42);
+ref = "threedotsupabove-ar";
+},
+{
+pos = (-10,-12);
+ref = "dotbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "D60430CC-413D-4C71-A2BA-80F481401B1A";
+shapes = (
+{
+ref = "behDotless-ar";
+},
+{
+pos = (-5,42);
+ref = "threedotsupabove-ar";
+},
+{
+pos = (-10,-12);
+ref = "dotbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "38B16E4C-306F-42AF-A25A-2CC48E1345D6";
+shapes = (
+{
+ref = "behDotless-ar";
+},
+{
+pos = (-5,42);
+ref = "threedotsupabove-ar";
+},
+{
+pos = (-10,-12);
+ref = "dotbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "68B62A55-562D-47B0-B894-E440F9560872";
+shapes = (
+{
+ref = "behDotless-ar";
+},
+{
+pos = (-5,42);
+ref = "threedotsupabove-ar";
+},
+{
+pos = (-10,-12);
+ref = "dotbelow-ar";
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = "behDotless-ar";
+},
+{
+pos = (-5,42);
+ref = "threedotsupabove-ar";
+},
+{
+pos = (-10,-12);
+ref = "dotbelow-ar";
+}
+);
+width = 606;
+}
+);
+script = arabic;
+unicode = 1873;
+}

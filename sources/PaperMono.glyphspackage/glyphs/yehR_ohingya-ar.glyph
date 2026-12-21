@@ -1,0 +1,141 @@
+{
+glyphname = "yehRohingya-ar";
+layers = (
+{
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "_yehRohingya-ar.fina";
+},
+{
+pos = (126,-12);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "4599DA20-11B8-4377-9644-F348DE39B89F";
+shapes = (
+{
+ref = "_yehRohingya-ar.fina";
+},
+{
+pos = (126,-12);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "4CA2F04C-3280-48E7-9B8C-98B1A36F294D";
+shapes = (
+{
+ref = "_yehRohingya-ar.fina";
+},
+{
+pos = (126,-12);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "_yehRohingya-ar.fina";
+},
+{
+pos = (126,-12);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "DA1FAF5A-537F-440E-BD41-77D83DA1BCD9";
+shapes = (
+{
+ref = "_yehRohingya-ar.fina";
+},
+{
+pos = (126,-12);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "9AEB9FF6-3FBE-480A-BB5A-F2E37BD4E958";
+shapes = (
+{
+ref = "_yehRohingya-ar.fina";
+},
+{
+pos = (126,-12);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "E3F91968-811D-44A2-AF8B-02F326B139BA";
+shapes = (
+{
+ref = "_yehRohingya-ar.fina";
+},
+{
+pos = (126,-12);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = "_yehRohingya-ar.fina";
+},
+{
+pos = (126,-12);
+ref = "twodotshorizontalbelow-ar";
+}
+);
+width = 606;
+}
+);
+script = arabic;
+unicode = 2220;
+}

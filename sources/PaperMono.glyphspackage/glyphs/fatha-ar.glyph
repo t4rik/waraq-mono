@@ -1,0 +1,191 @@
+{
+category = Mark;
+glyphname = "fatha-ar";
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (301,638);
+},
+{
+name = top;
+pos = (299,758);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "_fatha-ar";
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (301,638);
+},
+{
+name = top;
+pos = (299,758);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "9E8B7013-AE8C-4808-A5A6-E1FF4854D4FD";
+shapes = (
+{
+ref = "_fatha-ar";
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (301,638);
+},
+{
+name = top;
+pos = (299,758);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "508EF20E-A6D5-4D4E-B08C-5F4249320B21";
+shapes = (
+{
+ref = "_fatha-ar";
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (301,638);
+},
+{
+name = top;
+pos = (299,758);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "_fatha-ar";
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (301,638);
+},
+{
+name = top;
+pos = (299,758);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "89949AD7-913B-47C6-88DA-30FA1F8A92EA";
+shapes = (
+{
+ref = "_fatha-ar";
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (301,638);
+},
+{
+name = top;
+pos = (299,758);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "9351B04D-12C2-4B34-9C8D-8AE5A7339214";
+shapes = (
+{
+ref = "_fatha-ar";
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (301,638);
+},
+{
+name = top;
+pos = (299,758);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "E0A24270-4C32-4A7D-8CDB-74FE9CAEE2A4";
+shapes = (
+{
+ref = "_fatha-ar";
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (301,638);
+},
+{
+name = top;
+pos = (299,758);
+}
+);
+layerId = m003;
+shapes = (
+{
+ref = "_fatha-ar";
+}
+);
+width = 0;
+}
+);
+script = arabic;
+subCategory = Nonspacing;
+unicode = 1614;
+}

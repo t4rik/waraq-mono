@@ -16,7 +16,7 @@ from fontTools.misc.transform import Transform
 from glyphsLib import GSFont
 from glyphsLib.types import Transform as GSTransform
 
-FAMILY_NAME = "Paper Mono Term"
+FAMILY_NAME = "Waraq Mono"
 REMOVED_FEATURES = {"ss02", "ss03"}
 REMOVED_SUFFIXES = tuple("." + tag for tag in REMOVED_FEATURES)
 

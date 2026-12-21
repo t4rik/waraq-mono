@@ -1,0 +1,188 @@
+{
+glyphname = "lamVabove-ar.init.rlig";
+layers = (
+{
+anchors = (
+{
+name = overlap;
+pos = (0,0);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "lam-ar.init.rlig";
+},
+{
+pos = (173,472);
+ref = "vabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = overlap;
+pos = (0,0);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "29836517-2FDE-4141-9B18-23772A751C44";
+shapes = (
+{
+ref = "lam-ar.init.rlig";
+},
+{
+pos = (173,472);
+ref = "vabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = overlap;
+pos = (0,0);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "7FE2317A-6EBE-43DB-ACB6-A3E42F9FB94B";
+shapes = (
+{
+ref = "lam-ar.init.rlig";
+},
+{
+pos = (173,472);
+ref = "vabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = overlap;
+pos = (0,0);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "lam-ar.init.rlig";
+},
+{
+pos = (167,472);
+ref = "vabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = overlap;
+pos = (0,0);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "7F431909-4289-449A-A566-427F8BCBA1F4";
+shapes = (
+{
+ref = "lam-ar.init.rlig";
+},
+{
+pos = (164,472);
+ref = "vabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = overlap;
+pos = (0,0);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "98E77616-D33B-42AB-92AE-C460E4799DAE";
+shapes = (
+{
+ref = "lam-ar.init.rlig";
+},
+{
+pos = (164,472);
+ref = "vabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = overlap;
+pos = (0,0);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "1DC5674B-7190-4204-9E8A-1FC2763FF21E";
+shapes = (
+{
+ref = "lam-ar.init.rlig";
+},
+{
+pos = (164,472);
+ref = "vabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = overlap;
+pos = (0,0);
+}
+);
+layerId = m003;
+shapes = (
+{
+ref = "lam-ar.init.rlig";
+},
+{
+pos = (164,472);
+ref = "vabove-ar";
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}

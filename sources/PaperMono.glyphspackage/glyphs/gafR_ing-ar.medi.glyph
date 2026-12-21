@@ -1,0 +1,188 @@
+{
+glyphname = "gafRing-ar.medi";
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (328,-71);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "gaf-ar.medi";
+},
+{
+pos = (119,569);
+ref = ringArabic;
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (328,-71);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "EFF5ACB2-6F57-465A-BA1B-93C2C435D19C";
+shapes = (
+{
+ref = "gaf-ar.medi";
+},
+{
+pos = (119,569);
+ref = ringArabic;
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (328,-71);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "5D93DB57-31C3-4947-A850-BE43AED1CE21";
+shapes = (
+{
+ref = "gaf-ar.medi";
+},
+{
+pos = (119,569);
+ref = ringArabic;
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (328,-71);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "gaf-ar.medi";
+},
+{
+pos = (121,545);
+ref = ringArabic;
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (328,-71);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "BFC2B18E-5A97-475B-9E7D-A849FF8351BF";
+shapes = (
+{
+ref = "gaf-ar.medi";
+},
+{
+pos = (122,533);
+ref = ringArabic;
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (328,-71);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "E43EEC22-4FE5-45E5-A41D-C0E606B33EEF";
+shapes = (
+{
+ref = "gaf-ar.medi";
+},
+{
+pos = (121,521);
+ref = ringArabic;
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (328,-71);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "D0C0E055-F30A-4036-8329-6AB532C2B458";
+shapes = (
+{
+ref = "gaf-ar.medi";
+},
+{
+pos = (120,510);
+ref = ringArabic;
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (328,-71);
+}
+);
+layerId = m003;
+shapes = (
+{
+ref = "gaf-ar.medi";
+},
+{
+pos = (118,494);
+ref = ringArabic;
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}

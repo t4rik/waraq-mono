@@ -1,0 +1,188 @@
+{
+glyphname = "seenFourdotsabove-ar.init";
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (330,-71);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "seen-ar.init";
+},
+{
+pos = (36,82);
+ref = "fourdotsabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (330,-71);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "2F7B2E29-F4A7-4B98-A898-01196CBCA1B3";
+shapes = (
+{
+ref = "seen-ar.init";
+},
+{
+pos = (36,82);
+ref = "fourdotsabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (330,-71);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "FD1D529C-467F-4CDB-ABF6-0BB22AC1C232";
+shapes = (
+{
+ref = "seen-ar.init";
+},
+{
+pos = (36,82);
+ref = "fourdotsabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (340,-71);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "seen-ar.init";
+},
+{
+pos = (39,82);
+ref = "fourdotsabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (344,-71);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "1B630559-02FC-47E7-9CDE-159D8CC5AD79";
+shapes = (
+{
+ref = "seen-ar.init";
+},
+{
+pos = (40,82);
+ref = "fourdotsabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (337,-71);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "1FB50AA6-AB61-4B4C-8E88-50DA362D5BF7";
+shapes = (
+{
+ref = "seen-ar.init";
+},
+{
+pos = (36,82);
+ref = "fourdotsabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (329,-71);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "D7F717F6-A070-4577-978D-4C63E0B7FB3D";
+shapes = (
+{
+ref = "seen-ar.init";
+},
+{
+pos = (31,82);
+ref = "fourdotsabove-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (319,-71);
+}
+);
+layerId = m003;
+shapes = (
+{
+ref = "seen-ar.init";
+},
+{
+pos = (25,82);
+ref = "fourdotsabove-ar";
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}

@@ -1,0 +1,140 @@
+{
+glyphname = "yehTwodotsabove-farsi.fina";
+layers = (
+{
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "alefMaksura-ar.fina";
+},
+{
+pos = (-157,-141);
+ref = "twodotshorizontalabove-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "4D256BC7-4647-4879-AF27-C80B3805023D";
+shapes = (
+{
+ref = "alefMaksura-ar.fina";
+},
+{
+pos = (-157,-141);
+ref = "twodotshorizontalabove-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "DE8509F3-AE0B-4D16-8A41-2AF779FA3535";
+shapes = (
+{
+ref = "alefMaksura-ar.fina";
+},
+{
+pos = (-157,-141);
+ref = "twodotshorizontalabove-ar";
+}
+);
+width = 606;
+},
+{
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "alefMaksura-ar.fina";
+},
+{
+pos = (-140,-121);
+ref = "twodotshorizontalabove-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "16266DDA-4F4F-49E2-A06B-7BC201170D99";
+shapes = (
+{
+ref = "alefMaksura-ar.fina";
+},
+{
+pos = (-131,-111);
+ref = "twodotshorizontalabove-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "743989FC-6AA7-484A-B279-DD5919D826A9";
+shapes = (
+{
+ref = "alefMaksura-ar.fina";
+},
+{
+pos = (-131,-111);
+ref = "twodotshorizontalabove-ar";
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "5E8146A5-D5B5-4B9F-A4F7-74116A3BF395";
+shapes = (
+{
+ref = "alefMaksura-ar.fina";
+},
+{
+pos = (-131,-111);
+ref = "twodotshorizontalabove-ar";
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = "alefMaksura-ar.fina";
+},
+{
+pos = (-131,-111);
+ref = "twodotshorizontalabove-ar";
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}

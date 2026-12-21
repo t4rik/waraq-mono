@@ -1,0 +1,204 @@
+{
+glyphname = _bar;
+layers = (
+{
+anchors = (
+{
+name = _center;
+pos = (301,161);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(453,135,l),
+(453,183,l),
+(142,183,l),
+(142,135,l)
+);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (301,161);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "98F3F96A-0D66-465D-8B14-958B1A382C1A";
+shapes = (
+{
+closed = 1;
+nodes = (
+(453,135,l),
+(453,183,l),
+(142,183,l),
+(142,135,l)
+);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (301,161);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "9010770B-EE0C-49D4-A4FA-C0588C9A65A8";
+shapes = (
+{
+closed = 1;
+nodes = (
+(453,135,l),
+(453,183,l),
+(142,183,l),
+(142,135,l)
+);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (301,161);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+closed = 1;
+nodes = (
+(459,124,l),
+(459,189,l),
+(136,189,l),
+(136,124,l)
+);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (301,161);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "FA89EFA6-739D-4D7E-AB6A-62CEB7F567C4";
+shapes = (
+{
+closed = 1;
+nodes = (
+(462,119,l),
+(462,192,l),
+(133,192,l),
+(133,119,l)
+);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (301,161);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "12BB5400-8754-4D23-A1CA-285CDA786987";
+shapes = (
+{
+closed = 1;
+nodes = (
+(464,116,l),
+(464,195,l),
+(132,195,l),
+(132,116,l)
+);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (301,161);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "6286D1C4-87EC-4BAA-B863-F2098163DA03";
+shapes = (
+{
+closed = 1;
+nodes = (
+(465,114,l),
+(465,197,l),
+(130,197,l),
+(130,114,l)
+);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (301,161);
+}
+);
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(467,111,l),
+(467,200,l),
+(128,200,l),
+(128,111,l)
+);
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}

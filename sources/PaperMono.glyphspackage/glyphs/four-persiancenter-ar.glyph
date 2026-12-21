@@ -1,0 +1,164 @@
+{
+glyphname = "four-persiancenter-ar";
+layers = (
+{
+anchors = (
+{
+name = _center;
+pos = (311,150);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+pos = (-5,-267);
+ref = "_four-persian.small01";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (311,150);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "B144AAE2-6D38-4932-A6CA-6438C04A7BBD";
+shapes = (
+{
+pos = (-5,-267);
+ref = "_four-persian.small01";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (311,150);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "38C8966A-F3C2-40BA-9EE6-90C572873267";
+shapes = (
+{
+pos = (-5,-267);
+ref = "_four-persian.small01";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (311,150);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+pos = (-5,-267);
+ref = "_four-persian.small01";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (311,150);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "BC5BA6F0-CFC0-4DFD-A444-AAA617CF386A";
+shapes = (
+{
+pos = (-5,-267);
+ref = "_four-persian.small01";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (311,150);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "3E81F34D-DE59-4F3D-8B78-13FB51E5F5C1";
+shapes = (
+{
+pos = (-5,-267);
+ref = "_four-persian.small01";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (311,150);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "87B044A1-C9B6-4FBF-B86C-605FEEBF13D5";
+shapes = (
+{
+pos = (-5,-267);
+ref = "_four-persian.small01";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (311,150);
+}
+);
+layerId = m003;
+shapes = (
+{
+pos = (-5,-267);
+ref = "_four-persian.small01";
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}

@@ -1,0 +1,204 @@
+{
+glyphname = _stroke;
+layers = (
+{
+anchors = (
+{
+name = _center;
+pos = (302,158);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(438,135,l),
+(438,183,l),
+(168,183,l),
+(168,135,l)
+);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,158);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "5261C144-46E7-4D70-A65C-DC9A2D0B1D1A";
+shapes = (
+{
+closed = 1;
+nodes = (
+(438,135,l),
+(438,183,l),
+(168,183,l),
+(168,135,l)
+);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,158);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "CF2FE3B3-C715-4BD3-BB3E-1BB8BC693251";
+shapes = (
+{
+closed = 1;
+nodes = (
+(438,135,l),
+(438,183,l),
+(168,183,l),
+(168,135,l)
+);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,158);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+closed = 1;
+nodes = (
+(438,127,l),
+(438,191,l),
+(168,191,l),
+(168,127,l)
+);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,158);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "BC9689E8-DFF0-453D-A4D4-A06E672C7E2C";
+shapes = (
+{
+closed = 1;
+nodes = (
+(438,123,l),
+(438,195,l),
+(168,195,l),
+(168,123,l)
+);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,158);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "8387C6A7-3DCD-4788-A95E-DDAD93E37EDC";
+shapes = (
+{
+closed = 1;
+nodes = (
+(439,120,l),
+(439,197,l),
+(166,197,l),
+(166,120,l)
+);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,158);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "CB0BB28F-687D-47BA-9784-163AF821BFB3";
+shapes = (
+{
+closed = 1;
+nodes = (
+(441,118,l),
+(441,200,l),
+(165,200,l),
+(165,118,l)
+);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,158);
+}
+);
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(443,115,l),
+(443,203,l),
+(163,203,l),
+(163,115,l)
+);
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}

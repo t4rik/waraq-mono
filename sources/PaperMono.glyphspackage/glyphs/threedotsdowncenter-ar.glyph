@@ -1,0 +1,172 @@
+{
+glyphname = "threedotsdowncenter-ar";
+layers = (
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+pos = (0,479);
+ref = "_threedots-ar";
+scale = (1,-1);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "E9067D0C-7012-45E7-B143-E1DA1010B1F0";
+shapes = (
+{
+pos = (0,479);
+ref = "_threedots-ar";
+scale = (1,-1);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "F3EAEB7C-0D61-439E-AF50-D0BCF74119AB";
+shapes = (
+{
+pos = (0,479);
+ref = "_threedots-ar";
+scale = (1,-1);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+pos = (0,479);
+ref = "_threedots-ar";
+scale = (1,-1);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "A92E1F7A-1AD0-4663-94F3-E2736413CEE2";
+shapes = (
+{
+pos = (0,479);
+ref = "_threedots-ar";
+scale = (1,-1);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,157);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "3CE0FC47-2140-4473-A5F5-7DAE943A75F3";
+shapes = (
+{
+pos = (0,479);
+ref = "_threedots-ar";
+scale = (1,-1);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,153);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "851AA56B-3298-4EB3-8644-22A18A227800";
+shapes = (
+{
+pos = (0,479);
+ref = "_threedots-ar";
+scale = (1,-1);
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,146);
+}
+);
+layerId = m003;
+shapes = (
+{
+pos = (0,479);
+ref = "_threedots-ar";
+scale = (1,-1);
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}

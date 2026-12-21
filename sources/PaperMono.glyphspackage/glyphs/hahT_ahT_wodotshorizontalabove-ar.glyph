@@ -1,0 +1,149 @@
+{
+glyphname = "hahTahTwodotshorizontalabove-ar";
+layers = (
+{
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (30,-185);
+ref = "twodotstahcenter-ar";
+scale = (1,1);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "27A988FD-6BD3-4155-B628-410D1730C05B";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (30,-185);
+ref = "twodotstahcenter-ar";
+scale = (1,1);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "40114351-FEE3-49E5-B381-ACAA36B6E0A5";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (30,-185);
+ref = "twodotstahcenter-ar";
+scale = (1,1);
+}
+);
+width = 606;
+},
+{
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (37,-185);
+ref = "twodotstahcenter-ar";
+scale = (1,1);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "870102AD-68A5-43F6-87D5-41BF58C25C4E";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (40,-185);
+ref = "twodotstahcenter-ar";
+scale = (1,1);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "B5A265E2-E0C0-4685-9EA4-565248D4BFA1";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (47,-180);
+ref = "twodotstahcenter-ar";
+scale = (0.982,0.982);
+}
+);
+width = 606;
+},
+{
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "F3710AE5-D252-4849-A9C8-DEB5ACC5247C";
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (54,-176);
+ref = "twodotstahcenter-ar";
+scale = (0.964,0.964);
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = "hah-ar";
+},
+{
+pos = (63,-170);
+ref = "twodotstahcenter-ar";
+scale = (0.94,0.94);
+}
+);
+width = 606;
+}
+);
+script = arabic;
+unicode = 1903;
+}

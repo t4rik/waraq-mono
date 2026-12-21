@@ -1,0 +1,164 @@
+{
+glyphname = "threedotsupcenter-ar";
+layers = (
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+shapes = (
+{
+pos = (0,-166);
+ref = "_threedots-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+50
+);
+};
+layerId = "4F7DE0EF-37C5-441B-9BD6-83AAC7C14BDE";
+shapes = (
+{
+pos = (0,-166);
+ref = "_threedots-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+associatedMasterId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
+attr = {
+coordinates = (
+66
+);
+};
+layerId = "30329EA2-2B00-405E-B0BF-8037CF96771B";
+shapes = (
+{
+pos = (0,-166);
+ref = "_threedots-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+shapes = (
+{
+pos = (0,-166);
+ref = "_threedots-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+94
+);
+};
+layerId = "57750998-1857-4F28-83C4-7B2F593B5D6E";
+shapes = (
+{
+pos = (0,-166);
+ref = "_threedots-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+110
+);
+};
+layerId = "5B46F263-380E-49BA-BF34-250D509491A2";
+shapes = (
+{
+pos = (0,-166);
+ref = "_threedots-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+associatedMasterId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
+attr = {
+coordinates = (
+126
+);
+};
+layerId = "39146439-F747-4150-AB67-4B106D07ADA6";
+shapes = (
+{
+pos = (0,-166);
+ref = "_threedots-ar";
+}
+);
+width = 606;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (302,162);
+}
+);
+layerId = m003;
+shapes = (
+{
+pos = (0,-166);
+ref = "_threedots-ar";
+}
+);
+width = 606;
+}
+);
+script = arabic;
+}
