@@ -1,5 +1,7 @@
 Paper Mono
 Copyright (c) 2025 Lost Coast Labs, Inc. (Paper Design)
+Arabic glyphs: Copyright (c) 2019 - Present, Microsoft Corporation,
+with Reserved Font Name Cascadia Code.
 
 Based on Geist Mono
 Copyright (c) 2023 Vercel, in collaboration with basement.studio

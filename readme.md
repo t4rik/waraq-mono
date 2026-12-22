@@ -1,5 +1,7 @@
 # Waraq Mono
 
+![Waraq Mono](documentation/img/waraq-mono.png)
+
 A monospace font for code and terminals with Arabic support. It combines the Latin of [Paper Mono](https://github.com/paper-design/paper-mono) with the Arabic of [Cascadia Code](https://github.com/microsoft/cascadia-code).
 
 Waraq Mono is built from the strictly monospaced Paper Mono Term source, so terminals list it as a monospace family. It has eight weights, Thin to ExtraBold, and each Arabic weight is matched to a Cascadia weight (Regular uses Cascadia 350, Bold uses 600). Thin, ExtraLight and Light share Cascadia's lightest Arabic outlines.
