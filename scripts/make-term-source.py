@@ -6,6 +6,7 @@ The scripts applies the following changes:
 - Scales uniformly arrows, keyboard symbols, etc.
 - Renames the family.
 - Set isFixedPitch to true.
+- Makes the slashed zero the default, so it does not look like O.
 
 Usage: python3 scripts/make-term-source.py SOURCE.glyphspackage OUTPUT.glyphs
 """
@@ -118,6 +119,16 @@ def fit_wide_glyphs(font, width):
         print(f"  scaled {name} to {width}")
 
 
+def slash_zero(font):
+    """Move the slash of zero.zero into zero; zero.zero keeps it via its component."""
+    for master in font.masters:
+        slashed = font.glyphs["zero.zero"].layers[master.id]
+        slash = list(slashed.paths)
+        font.glyphs["zero"].layers[master.id].shapes.extend(slash)
+        for path in slash:
+            slashed.shapes.remove(path)
+
+
 def get_glyph_width(font, glyphName):
     return round(font.glyphs[glyphName].layers[font.masters[0].id].width)
 
@@ -136,6 +147,7 @@ def main():
 
     width = get_glyph_width(font, "space")
     fit_wide_glyphs(font, width)
+    slash_zero(font)
 
     font.familyName = FAMILY_NAME
     font.customParameters["isFixedPitch"] = 1
